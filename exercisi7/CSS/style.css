@@ -1,0 +1,323 @@
+*{
+    border-collapse: collapse;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f9f9f9;
+}
+
+/* .top-banner {
+    text-align: center;
+    padding: 20px 0;
+}
+
+
+
+.top-banner h1 {
+    font-size: 42px;
+    margin: 0;
+    font-weight: bold;
+}
+
+.yellow { color: #ffd33d; }
+.blue { color: #18a0fb; }
+.pink { color: #ff009d; }
+
+.top-banner p {
+    font-size: 14px;
+    color: #555;
+} */
+
+.banner{
+    display: block;
+    width: 100%;
+    height: 360px;
+    margin-inline: auto;
+}
+
+.menu {
+    background: hwb(323 0% 0%);
+    text-align: center;
+    padding: 10px 0;
+}
+
+.menu a {
+    color: white;
+    margin: 0 15px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.link_activo {
+    background-color: #601041;
+    padding: 10.5px;
+}
+
+.container {
+    display: flex;
+    width: 80%;
+    margin: 30px auto;
+}
+
+.posts {
+    width: 70%;
+}
+
+.post,
+.post3 {
+    background: white;
+    margin-bottom: 30px;
+    padding: 15px;
+    border-left: 5px solid #00c4cc;
+}
+
+.post2{
+    background: white;
+    margin-bottom: 30px;
+    padding: 15px;
+    border-right: 5px solid hwb(323 0% 0%);
+    margin-top: 80px;
+}
+
+
+
+.post h2 {
+    color: #00c4cc;
+    /* margin-top: 10px; */
+}
+
+.post1{
+    text-align: right;
+}
+
+.btn {
+    /* display: inline-block; */
+    background: #00c4cc;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    margin-top: 10px;
+    float: right;
+    /* padding-bottom: 50px; */
+}
+
+.btn2,.btn3 {
+    display: inline-block;
+    background: #00c4cc;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.post .fot1{
+    height: 150px;
+    float: left;
+    margin-right: 30px;
+}
+
+.post2 .fot2{
+    height:150px;
+    float: right;
+    margin-right: 30px;
+
+}
+.puente{
+    /* margin-top: 50px; */
+}
+
+.post3{
+    /* margin-top: 50px; */
+}
+
+.post3 .fot3{
+    height:150px;
+    float: right;
+    margin-right: 30px;
+}
+
+.barralateral {
+    width: 30%;
+    padding-left: 20px;
+}
+.autor{
+    background-color: orange;
+    margin-bottom: 50px;
+
+}
+
+.aut{
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.pana{
+    width: 150px;
+    border-radius: 100% ;
+   display: block;
+   margin-inline: auto;
+   
+
+
+}
+
+.pan{
+    width: 200px;
+    text-align: center;
+    padding-left: 89px;
+    padding-bottom: 50px;
+    padding-top: 10px;
+}
+
+.links{
+    background-color: #00c4cc;
+    text-align: center;
+    padding: 30px;
+}
+.otr{
+    text-align: center;
+    margin-bottom: 10px;
+ }
+
+ .enlace_lat{
+    display: block;
+    margin-bottom: 10px;
+ }
+
+
+.sidebar h3 {
+    color: #000;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar a {
+    color: #00c4cc;
+    text-decoration: none;
+}
+
+.pie {
+    background: #ff009d;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 10%;
+}
+
+.piedepagina {
+    width: 45%;
+}
+
+.piedepagina a {
+    color: white;
+    text-decoration: none;
+}
+
+.copy {
+    text-align: center;
+    background: #eee;
+    padding: 10px 0;
+    font-size: 12px;
+    color: #555;
+}
+
+/*  +++++++++++++++++++++++++++++++++++++++++++++ */
+
+.container_nosotros {
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+}
+
+.tarjeta_equi{
+    background-color: pink;
+    text-align: center;
+    height: 300px;
+    width: 250px;
+    margin: 20px;
+}
+
+.cabecera {
+    height: 60px;
+    background-image: url(../IMG/fondo.jpg)
+
+}
+
+.cuerpo{
+    padding-top: 100px;
+}
+
+
+.spo{
+    width: 130px;
+    border-radius: 100%;
+    margin-bottom:50px ;
+    
+}
+.num{
+    /* float: right; */
+    padding-right: 25px;
+    padding-top: 5px;
+}
+
+.call{
+/* float: left; */
+
+}
+
+.mail{
+
+ /* float: right; */
+ padding-right: 25px;
+ padding-top: 25px;
+}
+
+.gmail{
+
+/* float: left; */
+}
+
+.orslok{
+     width: 100px;
+    border-radius: 100%;
+    margin-bottom:50px ;
+}
+
+.mangel{
+ width: 100px;
+    border-radius: 100%;
+    margin-bottom:50px ;
+}
+
+.marvel{
+     width: 130px;
+    border-radius: 100%;
+    margin-bottom:50px ;
+}
+
+.container_contacto{
+  background-image: url("../IMG/paisaje-og.webp");
+  padding: 30px;
+}
+
+.izquierda{
+display: block;
+text-align: left;
+width: 200px;
+color:white;
+background-color: rgb(170, 70, 170);
+padding: 20px;
+margin-left: 20px;
+/* margin: 30px; */
+}
+
+.gmail_contacto{
+    color: red;
+   
+}
